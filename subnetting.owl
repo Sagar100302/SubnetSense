@@ -1,0 +1,376 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://example.org/subnetsense#"
+     xml:base="https://example.org/subnetsense"
+     xmlns:ss="https://example.org/subnetsense#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="https://example.org/subnetsense"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/subnetsense#assesses -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/subnetsense#assesses">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="https://example.org/subnetsense#Topic"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#extension -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/subnetsense#extension">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Topic"/>
+        <rdfs:range rdf:resource="https://example.org/subnetsense#Exercise"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#reinforcement -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/subnetsense#reinforcement">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Topic"/>
+        <rdfs:range rdf:resource="https://example.org/subnetsense#Exercise"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/subnetsense#answerIndex -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#answerIndex">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#choiceA -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#choiceA">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#choiceB -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#choiceB">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#choiceC -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#choiceC">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#explanation -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#explanation">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#order -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#order">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Topic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#question -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#question">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#reviewNote -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#reviewNote">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Topic"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/subnetsense#stage -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/subnetsense#stage">
+        <rdfs:domain rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/subnetsense#Exercise -->
+
+    <owl:Class rdf:about="https://example.org/subnetsense#Exercise">
+        <rdfs:comment>Represents a diagnostic, reinforcement or extension activity used to assess IPv4 subnetting knowledge.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/subnetsense#Topic -->
+
+    <owl:Class rdf:about="https://example.org/subnetsense#Topic">
+        <rdfs:comment>Represents an IPv4 subnetting concept that the learner studies and practises.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/subnetsense#C0 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#C0">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Capacity"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</answerIndex>
+        <choiceA>32</choiceA>
+        <choiceB>30</choiceB>
+        <choiceC>62</choiceC>
+        <explanation>There are 32 total addresses because 2^5 = 32, minus the network and broadcast addresses leaves 30.</explanation>
+        <question>How many usable host addresses does a conventional /27 subnet provide?</question>
+        <stage>diagnostic</stage>
+        <rdfs:label>C0</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#C1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#C1">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Capacity"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</answerIndex>
+        <choiceA>2</choiceA>
+        <choiceB>4</choiceB>
+        <choiceC>6</choiceC>
+        <explanation>There are four total addresses (2^2). Two remain usable after reserving network and broadcast.</explanation>
+        <question>How many usable host addresses does a conventional /30 subnet provide?</question>
+        <stage>reinforce</stage>
+        <rdfs:label>C1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#C2 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#C2">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Capacity"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</answerIndex>
+        <choiceA>/27</choiceA>
+        <choiceB>/26</choiceB>
+        <choiceC>/25</choiceC>
+        <explanation>/27 provides 30 usable hosts, while /26 provides 62. /25 provides 126 but is larger than needed.</explanation>
+        <question>Which is the smallest conventional subnet that supports 50 usable hosts?</question>
+        <stage>challenge</stage>
+        <rdfs:label>C2</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#Capacity -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#Capacity">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Topic"/>
+        <extension rdf:resource="https://example.org/subnetsense#C2"/>
+        <reinforcement rdf:resource="https://example.org/subnetsense#C1"/>
+        <order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</order>
+        <reviewNote>For conventional IPv4 subnets from /1 to /30, usable hosts = 2^(32 - prefix length) - 2. The network and broadcast addresses are reserved.</reviewNote>
+        <rdfs:label>Usable host capacity</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#M0 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#M0">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Membership"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</answerIndex>
+        <choiceA>Yes, both are in 192.0.2.32/27</choiceA>
+        <choiceB>No, they belong to different /27 networks</choiceB>
+        <choiceC>Yes, both are in 192.0.2.0/27</choiceC>
+        <explanation>A /27 has blocks of 32 addresses. Both .34 and .62 are within the .32 to .63 block.</explanation>
+        <question>Do 192.0.2.34 and 192.0.2.62 belong to the same /27 subnet?</question>
+        <stage>diagnostic</stage>
+        <rdfs:label>M0</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#M1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#M1">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Membership"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</answerIndex>
+        <choiceA>192.0.2.0</choiceA>
+        <choiceB>192.0.2.14</choiceB>
+        <choiceC>192.0.2.16</choiceC>
+        <explanation>A /28 block contains 16 addresses; .14 is in the first block beginning at .0.</explanation>
+        <question>What is the network address of 192.0.2.14/28?</question>
+        <stage>reinforce</stage>
+        <rdfs:label>M1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#M2 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#M2">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Membership"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</answerIndex>
+        <choiceA>198.51.100.62</choiceA>
+        <choiceB>198.51.100.120</choiceB>
+        <choiceC>198.51.100.130</choiceC>
+        <explanation>The .64/26 block ends at .127. Address .120 is inside it; .62 and .130 belong to other blocks.</explanation>
+        <question>Which address is in the same /26 subnet as 198.51.100.70?</question>
+        <stage>challenge</stage>
+        <rdfs:label>M2</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#Membership -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#Membership">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Topic"/>
+        <extension rdf:resource="https://example.org/subnetsense#M2"/>
+        <reinforcement rdf:resource="https://example.org/subnetsense#M1"/>
+        <order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</order>
+        <reviewNote>Two addresses belong to the same subnet if masking both addresses with the same prefix produces the same network address.</reviewNote>
+        <rdfs:label>Network membership</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#P0 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#P0">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Prefix"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</answerIndex>
+        <choiceA>255.255.255.0</choiceA>
+        <choiceB>255.255.255.192</choiceB>
+        <choiceC>255.255.255.224</choiceC>
+        <explanation>A /26 has 24 full mask bits plus two bits in the final octet: 128 + 64 = 192.</explanation>
+        <question>Which dotted-decimal subnet mask corresponds to /26?</question>
+        <stage>diagnostic</stage>
+        <rdfs:label>P0</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#P1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#P1">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Prefix"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</answerIndex>
+        <choiceA>255.255.0.0</choiceA>
+        <choiceB>255.255.255.0</choiceB>
+        <choiceC>255.255.255.255</choiceC>
+        <explanation>The first three octets are all ones and the fourth is zero, giving 255.255.255.0.</explanation>
+        <question>A /24 prefix uses 24 one-bits. Which mask represents it?</question>
+        <stage>reinforce</stage>
+        <rdfs:label>P1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#P2 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#P2">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Exercise"/>
+        <assesses rdf:resource="https://example.org/subnetsense#Prefix"/>
+        <answerIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</answerIndex>
+        <choiceA>/27</choiceA>
+        <choiceB>/28</choiceB>
+        <choiceC>/29</choiceC>
+        <explanation>240 has binary representation 11110000. The first 24 bits plus four more give /28.</explanation>
+        <question>What prefix corresponds to the mask 255.255.255.240?</question>
+        <stage>challenge</stage>
+        <rdfs:label>P2</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/subnetsense#Prefix -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/subnetsense#Prefix">
+        <rdf:type rdf:resource="https://example.org/subnetsense#Topic"/>
+        <extension rdf:resource="https://example.org/subnetsense#P2"/>
+        <reinforcement rdf:resource="https://example.org/subnetsense#P1"/>
+        <order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</order>
+        <reviewNote>An IPv4 address has 32 bits. A /n prefix sets the first n mask bits to 1 and the rest to 0.</reviewNote>
+        <rdfs:label>Prefix length and subnet masks</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

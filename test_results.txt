@@ -1,0 +1,20 @@
+test_all_correct_completion (__main__.TutorTests.test_all_correct_completion) ... ok
+test_annotation_tolerance (__main__.TutorTests.test_annotation_tolerance) ... ok
+test_bank (__main__.TutorTests.test_bank) ... ok
+test_confident_correct_extension (__main__.TutorTests.test_confident_correct_extension) ... ok
+test_correct_medium_reinforcement (__main__.TutorTests.test_correct_medium_reinforcement) ... ok
+test_correct_unsure_reinforcement (__main__.TutorTests.test_correct_unsure_reinforcement) ... ok
+test_duplicate (__main__.TutorTests.test_duplicate) ... ok
+test_followup_wrong_terminates_branch (__main__.TutorTests.test_followup_wrong_terminates_branch) ... ok
+test_invalid_and_stale_submissions (__main__.TutorTests.test_invalid_and_stale_submissions) ... ok
+test_malformed_bank (__main__.TutorTests.test_malformed_bank) ... ok
+test_multiple_routes_and_reset (__main__.TutorTests.test_multiple_routes_and_reset) ... ok
+test_network_answer_keys (__main__.TutorTests.test_network_answer_keys) ... ok
+test_scoring_separate (__main__.TutorTests.test_scoring_separate) ... ok
+test_wrong_high_confidence (__main__.TutorTests.test_wrong_high_confidence) ... ok
+test_wrong_low_confidence (__main__.TutorTests.test_wrong_low_confidence) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.019s
+
+OK
